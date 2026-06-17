@@ -1,1 +1,15 @@
-
+Task-03: Tic-Tac-Toe Web Application
+This project is an interactive Tic-Tac-Toe web application.
+Features
+Interactive Gameplay: Designed to handle user clicks and track the game state.
+Winning Conditions: Implements logic to check for winning conditions.
+Game Modes: Users can play against each other or against an AI opponent, aiming to get three markers in a row to win the game.
+Tech Stack:
+HTML: Used to structure the application.
+CSS: Used to style the interface.
+JavaScript: Used to implement the game's core functionalities.
+Live Demo
+Check out the live website here: https://vennela-123634.github.io/Task-03-Tic-Tac-Toe/
+How to Run Locally
+Clone this repository: git clone [https://github.com/vennela-123634/Task-03-Tic-Tac-Toe.git](https://github.com/vennela-123634/Task-03-Tic-Tac-Toe.git)
+Open index.html in your web browser to view the application.
